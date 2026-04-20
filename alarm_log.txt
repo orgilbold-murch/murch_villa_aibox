@@ -5771,3 +5771,31 @@
 2026-04-20 03:42:37,482 [INFO] Telegram photo sent successfully
 2026-04-20 03:42:37,483 [INFO] Alarm data: {"devId": "d816010005c5", "devSn": "d85c", "ch": "01", "chId": "-", "chName": "Коордиор", "msgType": "notify", "msgSource": "ai", "aiType": "human", "msgDisc": "auto report", "trackID": "202604201159", "sex": "female", "clothes": "light_blue_tee", "pants": "black_unknown", "bags": "no", "cap": "yes", "capColor": "-1", "hair": "short", "direction": "forward", "bAtrribute": "0", "capStatus": "-1", "sleeve": "-1", "clothesColor": "-1", "ridding": "-1", "smoking": "-1", "calling": "-1", "watchPhone": "-1", "running": "-1", "tumble": "-1", "score": "42.7", "time": "1776656554", "img_str_s": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS...", "img_str": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS..."}
 2026-04-20 03:42:37,484 [INFO] 66.181.178.209 - - [20/Apr/2026 03:42:37] "POST /alarm HTTP/1.1" 200 -
+2026-04-20 03:50:12,841 [INFO] Received POST request from 66.181.178.209
+2026-04-20 03:50:13,481 [INFO] Processing: aiType=human, msgType=notify
+2026-04-20 03:50:13,483 [INFO] Decoded image from 'img_str': 162233 bytes
+2026-04-20 03:50:13,483 [INFO] Image saved: alarm_images/human_20260420_035013.jpg
+2026-04-20 03:50:15,603 [INFO] Telegram photo sent successfully
+2026-04-20 03:50:15,604 [INFO] Alarm data: {"devId": "d816010005c5", "devSn": "d85c", "ch": "02", "chId": "-", "chName": "Граж баруун", "msgType": "notify", "msgSource": "ai", "aiType": "human", "msgDisc": "auto report", "trackID": "20260420111355", "sex": "male", "clothes": "gray_unknown", "pants": "black_unknown", "bags": "yes", "cap": "no", "capColor": "-1", "hair": "short", "direction": "forward", "bAtrribute": "0", "capStatus": "-1", "sleeve": "-1", "clothesColor": "-1", "ridding": "-1", "smoking": "-1", "calling": "-1", "watchPhone": "-1", "running": "-1", "tumble": "-1", "score": "29.6", "time": "1776657012", "img_str_s": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS...", "img_str": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS..."}
+2026-04-20 03:50:15,605 [INFO] 66.181.178.209 - - [20/Apr/2026 03:50:15] "POST /alarm HTTP/1.1" 200 -
+2026-04-20 03:50:26,541 [INFO] Received POST request from 66.181.178.209
+2026-04-20 03:50:27,348 [INFO] Processing: aiType=human, msgType=notify
+2026-04-20 03:50:27,349 [INFO] Decoded image from 'img_str': 212024 bytes
+2026-04-20 03:50:27,349 [INFO] Image saved: alarm_images/human_20260420_035027.jpg
+2026-04-20 03:50:29,585 [INFO] Telegram photo sent successfully
+2026-04-20 03:50:29,586 [INFO] Alarm data: {"devId": "d816010005c5", "devSn": "d85c", "ch": "04", "chId": "-", "chName": "Граж зүүн", "msgType": "notify", "msgSource": "ai", "aiType": "human", "msgDisc": "auto report", "trackID": "2026042011893", "sex": "male", "clothes": "gray_tee", "pants": "black_leggings", "bags": "no", "cap": "no", "capColor": "-1", "hair": "short", "direction": "forward", "bAtrribute": "0", "capStatus": "-1", "sleeve": "-1", "clothesColor": "-1", "ridding": "-1", "smoking": "-1", "calling": "-1", "watchPhone": "-1", "running": "-1", "tumble": "-1", "score": "32.3", "time": "1776657026", "img_str_s": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS...", "img_str": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS..."}
+2026-04-20 03:50:29,586 [INFO] 66.181.178.209 - - [20/Apr/2026 03:50:29] "POST /alarm HTTP/1.1" 200 -
+2026-04-20 03:50:29,791 [INFO] Received POST request from 66.181.178.209
+2026-04-20 03:50:30,527 [INFO] Processing: aiType=human, msgType=notify
+2026-04-20 03:50:30,527 [INFO] Decoded image from 'img_str': 205201 bytes
+2026-04-20 03:50:30,527 [INFO] Image saved: alarm_images/human_20260420_035030.jpg
+2026-04-20 03:50:32,637 [INFO] Telegram photo sent successfully
+2026-04-20 03:50:32,639 [INFO] Alarm data: {"devId": "d816010005c5", "devSn": "d85c", "ch": "04", "chId": "-", "chName": "Граж зүүн", "msgType": "notify", "msgSource": "ai", "aiType": "human", "msgDisc": "auto report", "trackID": "2026042011895", "sex": "female", "clothes": "gray_tee", "pants": "black_shorts", "bags": "yes", "cap": "no", "capColor": "-1", "hair": "short", "direction": "backward", "bAtrribute": "0", "capStatus": "-1", "sleeve": "-1", "clothesColor": "-1", "ridding": "-1", "smoking": "-1", "calling": "-1", "watchPhone": "-1", "running": "-1", "tumble": "-1", "score": "32.2", "time": "1776657028", "img_str_s": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS...", "img_str": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS..."}
+2026-04-20 03:50:32,639 [INFO] 66.181.178.209 - - [20/Apr/2026 03:50:32] "POST /alarm HTTP/1.1" 200 -
+2026-04-20 03:50:35,414 [INFO] Received POST request from 66.181.178.209
+2026-04-20 03:50:35,876 [INFO] Processing: aiType=human, msgType=notify
+2026-04-20 03:50:35,876 [INFO] Decoded image from 'img_str': 111385 bytes
+2026-04-20 03:50:35,876 [INFO] Image saved: alarm_images/human_20260420_035035.jpg
+2026-04-20 03:50:37,512 [INFO] Telegram photo sent successfully
+2026-04-20 03:50:37,513 [INFO] Alarm data: {"devId": "d816010005c5", "devSn": "d85c", "ch": "00", "chId": "-test", "chName": "Үүдний камер", "msgType": "notify", "msgSource": "ai", "aiType": "human", "msgDisc": "auto report", "trackID": "20260420111285", "sex": "male", "clothes": "gray_tee", "pants": "gray_unknown", "bags": "no", "cap": "no", "capColor": "-1", "hair": "short", "direction": "forward", "bAtrribute": "0", "capStatus": "-1", "sleeve": "-1", "clothesColor": "-1", "ridding": "-1", "smoking": "-1", "calling": "-1", "watchPhone": "-1", "running": "-1", "tumble": "-1", "score": "27.2", "time": "1776657030", "img_str_s": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS...", "img_str": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS..."}
+2026-04-20 03:50:37,514 [INFO] 66.181.178.209 - - [20/Apr/2026 03:50:37] "POST /alarm HTTP/1.1" 200 -
