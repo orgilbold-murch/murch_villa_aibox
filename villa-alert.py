@@ -282,6 +282,10 @@ def handle_alarm():
         logger.info(f"Skipped '{ai_type}' message (filtered)")
         return jsonify({"status": "ok", "message": "Filtered"}), 200
 
+# ============================================================
+# Check score threshold for face and alarm types 
+# ============================================================
+
     score_value = alarm_data.get("score")
     if score_value is not None:
         try:
