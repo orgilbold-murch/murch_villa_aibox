@@ -1,0 +1,12 @@
+==================================================
+  Dahua Камер → Telegram Сэрэмжлүүлгийн Сервер v2
+==================================================
+  Listening on: http://0.0.0.0:5000
+  Alarm endpoint: http://YOUR_IP:5000/alarm
+  Test endpoint: http://YOUR_IP:5000/test
+  Filtering out: {'sum'}
+==================================================
+ * Serving Flask app 'villa-alert'
+ * Debug mode: off
+Address already in use
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.
