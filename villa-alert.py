@@ -28,6 +28,7 @@ SAVE_IMAGES = True
 IMAGE_SAVE_DIR = "alarm_images"
 
 IGNORED_AI_TYPES = {"sum"}
+MIN_SCORE_THRESHOLD = 60
 
 # ============================================================
 # Mongolian translation dictionaries
@@ -280,6 +281,16 @@ def handle_alarm():
     if ai_type in IGNORED_AI_TYPES:
         logger.info(f"Skipped '{ai_type}' message (filtered)")
         return jsonify({"status": "ok", "message": "Filtered"}), 200
+
+    score_value = alarm_data.get("score")
+    if score_value is not None:
+        try:
+            score_number = float(score_value)
+        except (TypeError, ValueError):
+            score_number = None
+        if score_number is not None and score_number < MIN_SCORE_THRESHOLD:
+            logger.info(f"Skipped low-score alarm (score={score_number}%, threshold={MIN_SCORE_THRESHOLD}%)")
+            return jsonify({"status": "ok", "message": "Filtered low score"}), 200
 
     logger.info(f"Processing: aiType={ai_type}, msgType={msg_type}")
 

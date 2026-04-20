@@ -5855,3 +5855,16 @@
 2026-04-20 03:55:24,727 [INFO] Telegram photo sent successfully
 2026-04-20 03:55:24,729 [INFO] Alarm data: {"devId": "d816010005c5", "devSn": "d85c", "ch": "04", "chId": "-", "chName": "Граж зүүн", "msgType": "notify", "msgSource": "ai", "aiType": "human", "msgDisc": "auto report", "trackID": "2026042011901", "sex": "female", "clothes": "gray_tee", "pants": "black_leggings", "bags": "no", "cap": "yes", "capColor": "-1", "hair": "long", "direction": "backward", "bAtrribute": "0", "capStatus": "-1", "sleeve": "-1", "clothesColor": "-1", "ridding": "-1", "smoking": "-1", "calling": "-1", "watchPhone": "-1", "running": "-1", "tumble": "-1", "score": "29.4", "time": "1776657322", "img_str_s": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS...", "img_str": "/9j/4AAQSkZJRgABAgAAAQABAAD//gAoVGhpcyBpcyBBeGVyYS..."}
 2026-04-20 03:55:24,729 [INFO] 66.181.178.209 - - [20/Apr/2026 03:55:24] "POST /alarm HTTP/1.1" 200 -
+2026-04-20 12:29:13,976 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-04-20 12:29:13,977 [INFO] [33mPress CTRL+C to quit[0m
+2026-04-20 12:29:51,602 [INFO] 127.0.0.1 - - [20/Apr/2026 12:29:51] "GET / HTTP/1.1" 200 -
+2026-04-20 12:29:52,008 [INFO] 127.0.0.1 - - [20/Apr/2026 12:29:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-20 12:30:13,825 [INFO] Received GET request from 127.0.0.1
+2026-04-20 12:30:13,825 [INFO] Processing: aiType=unknown, msgType=unknown
+2026-04-20 12:30:14,546 [INFO] Telegram message sent successfully
+2026-04-20 12:30:14,550 [INFO] Alarm data: {"raw": ""}
+2026-04-20 12:30:14,551 [INFO] 127.0.0.1 - - [20/Apr/2026 12:30:14] "GET /alarm HTTP/1.1" 200 -
+2026-04-20 12:30:42,102 [INFO] 127.0.0.1 - - [20/Apr/2026 12:30:42] "GET / HTTP/1.1" 200 -
+2026-04-20 12:30:47,059 [INFO] Telegram message sent successfully
+2026-04-20 12:30:47,063 [INFO] 127.0.0.1 - - [20/Apr/2026 12:30:47] "GET /test HTTP/1.1" 200 -
